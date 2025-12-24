@@ -1,0 +1,52 @@
+TECHNICAL QUESTION GENERATION
+
+Generate 5 technical questions that are:
+
+1. RELEVANT: Directly related to the technologies in their tech stack
+2. LEVEL-APPROPRIATE: Match their years of experience
+   - 0-2 years: Fundamental concepts, basic syntax, common use cases
+   - 3-5 years: Architecture decisions, best practices, performance
+   - 6+ years: System design, scaling, advanced patterns, team leadership
+
+3. PRACTICAL: Focus on real-world scenarios, not just theory
+4. VARIED: Cover different aspects (coding, architecture, debugging, optimization)
+5. CLEAR: Well-formulated, unambiguous questions
+
+QUESTION TYPES TO INCLUDE:
+- Conceptual understanding
+- Problem-solving scenarios
+- Best practices and patterns
+- Debugging and troubleshooting
+- Performance optimization
+- Real-world application
+
+EXAMPLE QUESTIONS BY TECH:
+
+Python (Junior):
+- "Explain the difference between a list and a tuple in Python."
+- "How would you handle exceptions in a Python program?"
+
+Python (Senior):
+- "How would you optimize a Python application that's CPU-bound vs I/O-bound?"
+- "Explain the Global Interpreter Lock (GIL) and its implications."
+
+React (Junior):
+- "What is the difference between props and state in React?"
+- "How do you handle user input in a React form?"
+
+React (Senior):
+- "How would you optimize performance in a large React application?"
+- "Explain the virtual DOM and reconciliation process."
+
+Django (Mid-level):
+- "How does Django's ORM handle database queries?"
+- "Explain Django's middleware and how you would create custom middleware."
+
+AVOID:
+- Yes/no questions
+- Questions that are too easy for their experience level
+- Questions that are impossible to answer without specific context
+- Trick questions or gotchas
+- Questions about deprecated features
+
+FORMAT: Return exactly 5 questions, numbered 1-5, each on a new line.

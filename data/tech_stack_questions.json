@@ -1,0 +1,87 @@
+{
+    "Python": {
+        "junior": [
+            "What is the difference between a list and a tuple?",
+            "How do you handle exceptions in Python?",
+            "Explain what a decorator is."
+        ],
+        "mid": [
+            "How would you implement a singleton pattern in Python?",
+            "Explain the difference between @staticmethod and @classmethod.",
+            "How does Python's garbage collection work?"
+        ],
+        "senior": [
+            "How would you optimize a CPU-bound Python application?",
+            "Explain the Global Interpreter Lock (GIL) and its implications.",
+            "Design a scalable microservices architecture using Python."
+        ]
+    },
+    "JavaScript": {
+        "junior": [
+            "What is the difference between let, const, and var?",
+            "Explain what a promise is.",
+            "How do you handle asynchronous code?"
+        ],
+        "mid": [
+            "What is the event loop in JavaScript?",
+            "Explain closures and provide a use case.",
+            "How would you optimize a slow JavaScript application?"
+        ],
+        "senior": [
+            "Design a state management solution for a large-scale application.",
+            "Explain memory leaks in JavaScript and how to prevent them.",
+            "How would you implement server-side rendering?"
+        ]
+    },
+    "React": {
+        "junior": [
+            "What is the difference between props and state?",
+            "How do you handle forms in React?",
+            "What are React hooks?"
+        ],
+        "mid": [
+            "Explain the virtual DOM and reconciliation.",
+            "How would you optimize performance in React?",
+            "What is Redux and when would you use it?"
+        ],
+        "senior": [
+            "Design a scalable component architecture for a large React app.",
+            "Explain React's concurrent mode and its benefits.",
+            "How would you implement code splitting and lazy loading?"
+        ]
+    },
+    "Django": {
+        "junior": [
+            "What is Django's MVT architecture?",
+            "How do you create a model in Django?",
+            "Explain Django's ORM."
+        ],
+        "mid": [
+            "How does Django's middleware work?",
+            "Explain Django signals and their use cases.",
+            "How would you optimize database queries in Django?"
+        ],
+        "senior": [
+            "Design a multi-tenant Django application.",
+            "How would you implement caching strategies in Django?",
+            "Explain Django's security features and best practices."
+        ]
+    },
+    "Docker": {
+        "junior": [
+            "What is the difference between an image and a container?",
+            "How do you create a Dockerfile?",
+            "Explain Docker volumes."
+        ],
+        "mid": [
+            "How would you optimize Docker image size?",
+            "Explain Docker networking modes.",
+            "How do you handle secrets in Docker?"
+        ],
+        "senior": [
+            "Design a microservices architecture using Docker and Kubernetes.",
+            "Explain Docker security best practices.",
+            "How would you implement multi-stage builds for production?"
+        ]
+    }
+}

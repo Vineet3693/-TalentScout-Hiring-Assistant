@@ -1,0 +1,18 @@
+{
+    "full_name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1-555-0123",
+    "experience_years": 5,
+    "desired_position": "Senior Full-Stack Developer",
+    "location": "San Francisco, CA",
+    "tech_stack": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+    ],
+    "timestamp": "2025-12-24T10:00:00",
+    "notes": "This is sample anonymized candidate data for testing purposes."
+}
